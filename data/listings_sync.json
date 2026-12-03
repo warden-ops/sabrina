@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:45:18.242317+00:00",
+  "generatedAt": "2026-12-03T14:07:21.352384+00:00",
   "agentUrl": "https://propriodirect.com/sabrina-lagasse/",
   "includeSold": true,
   "maxListings": 30,
@@ -41,14 +41,6 @@
       "source": "centris",
       "publicPath": "/ca/qc/sorel-tracy/centre/51-rue-de-la-comtesse/",
       "ogShareImage": "assets/img/proprietes/24830070/og-share.jpg"
-    },
-    {
-      "uls": "27154952",
-      "photoCount": 0,
-      "photos": [],
-      "source": "proprio",
-      "publicPath": "/ca/qc/sorel-tracy/centre/2604-rue-mandeville/",
-      "ogShareImage": null
     },
     {
       "uls": "20564170",
@@ -141,6 +133,14 @@
       "source": "centris",
       "publicPath": "/ca/qc/hinchinbrooke/centre/2160-ch-d-athelstan/",
       "ogShareImage": "assets/img/proprietes/27574056/og-share.jpg"
+    },
+    {
+      "uls": "27154952",
+      "photoCount": 0,
+      "photos": [],
+      "source": "proprio",
+      "publicPath": "/ca/qc/sorel-tracy/centre/2604-rue-mandeville/",
+      "ogShareImage": null
     },
     {
       "uls": "10480457",
