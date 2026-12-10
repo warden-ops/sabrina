@@ -1,7 +1,7 @@
 {
   "baseUrl": "https://vendreavecsabrina.ca",
   "agentUrl": "https://propriodirect.com/sabrina-lagasse/",
-  "generatedAt": "2026-12-08T22:47:31.086028+00:00",
+  "generatedAt": "2026-12-10T01:57:07.841720+00:00",
   "listings": [
     {
       "uls": "26933702",
@@ -89,86 +89,6 @@
       "additionalInfo": "Confort, emplacement stratégique et commodités! Bienvenue au 2355, rue Henri-Cyr, à Saint-Hubert! Située au 3e étage, cette charmante unité vous propose un milieu de vie agréable et fonctionnel, où chaque espace répond aux besoins du quotidien. LES CARACTÉRISTIQUES DE L'UNITÉ Deux chambres à coucher de bonnes dimensions; Salon accueillant et convivial; Cuisine fonctionnelle; Salle à manger idéale pour recevoir; Salle de bain avec douche indépendante et baignoire; Terrasse privée pour profiter pleinement des belles journées. DES ATOUTS Cette unité bénéficie de deux espaces de stationnement ainsi que d'un espace de rangement extérieur. Ce dernier constitue un avantage considérable, puisque seulement quatre copropriétaires bénéficient d'un rangement extérieur au sein de cette copropriété. UN EMPLACEMENT STRATÉGIQUE Profitez des avantages d'un secteur résidentiel tout en bénéficiant d'une proximité appréciable avec les services essentiels. À quelques pas du parc Donald-Scott et de son aire de jeux; À proximité des écoles primaires, secondaires et des garderies; Près des Promenades du Parc et du Carrefour Saint-Hubert; Épiceries, pharmacies, restaurants, institutions financières et nombreux commerces facilement accessibles; À proximité du boulevard Cousineau et du chemin de Chambly; Accès facile au transport en commun et aux pistes cyclables; À quelques minutes des Promenades Saint-Bruno; Accès facile à l'autoroute 30 et à la route 116. Que vous soyez à la recherche d'une première propriété ou d'un milieu de vie pratique et agréable, ce condo saura répondre à vos attentes grâce à son emplacement et à ses commodités distinctives. Une belle occasion de devenir propriétaire dans un secteur où tout est à portée de main! Planifiez votre visite dès maintenant!"
     },
     {
-      "uls": "11428827",
-      "country": "ca",
-      "province": "qc",
-      "city": "sorel-tracy",
-      "sector": "centre",
-      "street": "369a-369b-rue-du-bord-de-l-eau",
-      "title": "369A-369B, Rue du Bord-de-l'Eau - Sorel-Tracy",
-      "shareTitle": "Duplex - 369A-369B, Rue du Bord-de-l'Eau, Sorel-Tracy",
-      "price": "464 900 $",
-      "address": "369A-369B, Rue du Bord-de-l'Eau",
-      "cityLabel": "Sorel-Tracy",
-      "propertyType": "Duplex",
-      "size": "",
-      "beds": "3",
-      "baths": "1",
-      "sold": false,
-      "isNew": true,
-      "description": "Magnifique duplex ayant bénéficié d'un entretien soigné au fil des années par sa propriétaire actuelle! Composé de deux spacieux logements de 5 1/2, cet immeuble se démarque par la qualité de son entretien. Le logement du haut propose une cuisine rénovée, une salle de bain moderne avec une grande douche et un bain indépendant ainsi que 3 chambres à coucher de bonnes dimensions. Le logement du bas est également très propre et bien entretenu, avec de beaux planchers rénovés. Grande cour arrière et cabanon complètent ce beau duplex. Une excellente occasion d'investissement!",
-      "proprioUrl": "https://propriodirect.com/monteregie/sorel-tracy/duplex-a-vendre/369a-369b-rue-du-bord-de-l-eau-11428827/",
-      "centrisUrl": "https://www.centris.ca/fr/propriete~a-vendre/11428827",
-      "fallbackImage": "11428827.jpg",
-      "publicPath": "/ca/qc/sorel-tracy/centre/369a-369b-rue-du-bord-de-l-eau/",
-      "postalCode": "J3P5Y2",
-      "datePosted": "2026/12/07",
-      "yearBuilt": "1988",
-      "livingArea": "",
-      "floorLevel": "",
-      "condoFees": "",
-      "parking": "",
-      "highlights": {
-        "Année de construction": "1988"
-      },
-      "details": {
-        "Toiture": "Bardeaux d'asphalte",
-        "Zonage": "Résidentiel",
-        "Mode de chauffage": "Plinthes électriques",
-        "Système d'égouts": "Municipal",
-        "Énergie pour le chauffage": "Électricité",
-        "Fenêtres": "PVC",
-        "Approvisionnement en eau": "Municipalité"
-      },
-      "inclusions": "chauffe-eau, luminaires, thermopompes, cabanon Exclu biens des locataires",
-      "exclusions": "",
-      "rooms": [
-        {
-          "name": "Cuisine",
-          "level": "Sous-sol",
-          "dimensions": "22.3 X 13.7 ft / 6.78 X 4.14 m",
-          "flooring": "Céramique"
-        },
-        {
-          "name": "Cuisine",
-          "level": "1er niveau/RDC",
-          "dimensions": "22.2 X 14.1 ft / 6.76 X 4.29 m",
-          "flooring": "Céramique"
-        },
-        {
-          "name": "Salle de bains",
-          "level": "Sous-sol",
-          "dimensions": "11.9 X 10.2 ft / 3.58 X 3.10 m",
-          "flooring": "Céramique"
-        },
-        {
-          "name": "Salle de bains",
-          "level": "1er niveau/RDC",
-          "dimensions": "12.3 X 9.1 ft irr / 3.73 X 2.77 m irr",
-          "flooring": "Céramique"
-        }
-      ],
-      "taxes": {
-        "Total taxes": "3,516 $",
-        "Taxes municipales": "3,333 $",
-        "Taxes scolaires": "183 $",
-        "Terrain": "124,000 $",
-        "Bâtiment": "209,900 $",
-        "Évaluation totale": "333,900 $"
-      },
-      "additionalInfo": "Magnifique duplex ayant bénéficié d'un entretien remarquable au fil des années par sa propriétaire actuelle. Composé de deux spacieux logements de type 5 ½, cet immeuble représente une belle occasion d'investissement. LOGEMENT SUPÉRIEUR Grande cuisine rénovée au goût du jour; Superbe salle de bain rénovée avec grande douche et bain; Trois chambres à coucher de bonnes dimensions; Espaces de vie chaleureux et accueillants; Locataire fiable et respectueuse, ponctuelle dans le paiement de son loyer et prenant grand soin de son logement. LOGEMENT INFÉRIEUR Spacieux logement de type 5 ½; Planchers rénovés; Logement propre et soigneusement entretenu par la locataire actuelle; Espaces de vie fonctionnels et confortables. EXTÉRIEUR Grand terrain arrière permettant de profiter pleinement des belles journées estivales; Cabanon offrant un espace de rangement supplémentaire. SECTEUR À proximité de la rivière Richelieu; Près du parc Bord-de-l'Eau et du parc du Marinier; Environnement agréable, propice aux promenades et aux activités extérieures. La qualité de l'entretien de l'immeuble, les rénovations effectuées ainsi que le soin apporté aux logements par les locataires actuelles constituent de véritables atouts pour un futur acquéreur. Une excellente occasion pour un investisseur à la recherche d'un immeuble bien entretenu avec des locataires déjà en place!"
-    },
-    {
       "uls": "15198672",
       "country": "ca",
       "province": "qc",
@@ -252,6 +172,86 @@
         "Évaluation totale": "413,700 $"
       },
       "additionalInfo": "Découvrez le 271, rue Daniel Sud à Saint-Amable, une charmante propriété où confort, convivialité et qualité de vie se rencontrent! UN INTÉRIEUR CHALEUREUX ET FONCTIONNEL Le rez-de-chaussée vous accueille avec une magnifique cuisine rénovée au goût du jour, un salon, deux chambres à coucher ainsi qu'une belle salle de bain agrémentée d'une grande douche vitrée. Le sous-sol propose une troisième chambre à coucher, une salle familiale, une salle de bain avec baignoire et espace laveuse-sécheuse, un espace de rangement ainsi qu'une salle mécanique. Il ne reste qu'à compléter la finition du gypse, et des plafonds pour profiter pleinement de cet espace et le personnaliser selon vos goûts. UNE COUR PENSÉE POUR PROFITER DE LA VIE Laissez-vous charmer par cette magnifique cour aménagée, véritable espace de détente à domicile! Ses nombreuses terrasses vous permettront de créer différents espaces de vie extérieurs, que ce soit pour recevoir vos proches, savourer votre café matinal ou profiter d'un moment de relaxation dans le spa. Un aménagement qui nécessite peu d'entretien gazonné et vous permet de consacrer davantage de temps aux petits plaisirs de la vie! UN EMPLACEMENT DE CHOIX POUR TOUTE LA FAMILLE Située dans un secteur résidentiel de Saint-Amable, cette propriété bénéficie d'un environnement propice à la vie familiale, à proximité des écoles primaires et secondaire, des garderies, des parcs, du réseau cyclable, des commerces et des services essentiels. Profitez notamment du parc Notre-Dame-de-la-Paix, de ses installations aquatiques et récréatives, ainsi que du parc Le Rocher pour vos escapades en nature et vos activités de plein air. Une propriété qui vous invite à profiter pleinement de chaque saison, à l'intérieur comme à l'extérieur. Venez découvrir votre prochain chez-vous!"
+    },
+    {
+      "uls": "11428827",
+      "country": "ca",
+      "province": "qc",
+      "city": "sorel-tracy",
+      "sector": "centre",
+      "street": "369a-369b-rue-du-bord-de-l-eau",
+      "title": "369A-369B, Rue du Bord-de-l'Eau - Sorel-Tracy",
+      "shareTitle": "Duplex - 369A-369B, Rue du Bord-de-l'Eau, Sorel-Tracy",
+      "price": "464 900 $",
+      "address": "369A-369B, Rue du Bord-de-l'Eau",
+      "cityLabel": "Sorel-Tracy",
+      "propertyType": "Duplex",
+      "size": "",
+      "beds": "3",
+      "baths": "1",
+      "sold": false,
+      "isNew": true,
+      "description": "Magnifique duplex ayant bénéficié d'un entretien soigné au fil des années par sa propriétaire actuelle! Composé de deux spacieux logements de 5 1/2, cet immeuble se démarque par la qualité de son entretien. Le logement du haut propose une cuisine rénovée, une salle de bain moderne avec une grande douche et un bain indépendant ainsi que 3 chambres à coucher de bonnes dimensions. Le logement du bas est également très propre et bien entretenu, avec de beaux planchers rénovés. Grande cour arrière et cabanon complètent ce beau duplex. Une excellente occasion d'investissement!",
+      "proprioUrl": "https://propriodirect.com/monteregie/sorel-tracy/duplex-a-vendre/369a-369b-rue-du-bord-de-l-eau-11428827/",
+      "centrisUrl": "https://www.centris.ca/fr/propriete~a-vendre/11428827",
+      "fallbackImage": "11428827.jpg",
+      "publicPath": "/ca/qc/sorel-tracy/centre/369a-369b-rue-du-bord-de-l-eau/",
+      "postalCode": "J3P5Y2",
+      "datePosted": "2026/12/07",
+      "yearBuilt": "1988",
+      "livingArea": "",
+      "floorLevel": "",
+      "condoFees": "",
+      "parking": "",
+      "highlights": {
+        "Année de construction": "1988"
+      },
+      "details": {
+        "Toiture": "Bardeaux d'asphalte",
+        "Zonage": "Résidentiel",
+        "Mode de chauffage": "Plinthes électriques",
+        "Système d'égouts": "Municipal",
+        "Énergie pour le chauffage": "Électricité",
+        "Fenêtres": "PVC",
+        "Approvisionnement en eau": "Municipalité"
+      },
+      "inclusions": "chauffe-eau, luminaires, thermopompes, cabanon Exclu biens des locataires",
+      "exclusions": "",
+      "rooms": [
+        {
+          "name": "Cuisine",
+          "level": "Sous-sol",
+          "dimensions": "22.3 X 13.7 ft / 6.78 X 4.14 m",
+          "flooring": "Céramique"
+        },
+        {
+          "name": "Cuisine",
+          "level": "1er niveau/RDC",
+          "dimensions": "22.2 X 14.1 ft / 6.76 X 4.29 m",
+          "flooring": "Céramique"
+        },
+        {
+          "name": "Salle de bains",
+          "level": "Sous-sol",
+          "dimensions": "11.9 X 10.2 ft / 3.58 X 3.10 m",
+          "flooring": "Céramique"
+        },
+        {
+          "name": "Salle de bains",
+          "level": "1er niveau/RDC",
+          "dimensions": "12.3 X 9.1 ft irr / 3.73 X 2.77 m irr",
+          "flooring": "Céramique"
+        }
+      ],
+      "taxes": {
+        "Total taxes": "3,516 $",
+        "Taxes municipales": "3,333 $",
+        "Taxes scolaires": "183 $",
+        "Terrain": "124,000 $",
+        "Bâtiment": "209,900 $",
+        "Évaluation totale": "333,900 $"
+      },
+      "additionalInfo": "Magnifique duplex ayant bénéficié d'un entretien remarquable au fil des années par sa propriétaire actuelle. Composé de deux spacieux logements de type 5 ½, cet immeuble représente une belle occasion d'investissement. LOGEMENT SUPÉRIEUR Grande cuisine rénovée au goût du jour; Superbe salle de bain rénovée avec grande douche et bain; Trois chambres à coucher de bonnes dimensions; Espaces de vie chaleureux et accueillants; Locataire fiable et respectueuse, ponctuelle dans le paiement de son loyer et prenant grand soin de son logement. LOGEMENT INFÉRIEUR Spacieux logement de type 5 ½; Planchers rénovés; Logement propre et soigneusement entretenu par la locataire actuelle; Espaces de vie fonctionnels et confortables. EXTÉRIEUR Grand terrain arrière permettant de profiter pleinement des belles journées estivales; Cabanon offrant un espace de rangement supplémentaire. SECTEUR À proximité de la rivière Richelieu; Près du parc Bord-de-l'Eau et du parc du Marinier; Environnement agréable, propice aux promenades et aux activités extérieures. La qualité de l'entretien de l'immeuble, les rénovations effectuées ainsi que le soin apporté aux logements par les locataires actuelles constituent de véritables atouts pour un futur acquéreur. Une excellente occasion pour un investisseur à la recherche d'un immeuble bien entretenu avec des locataires déjà en place!"
     },
     {
       "uls": "24830070",

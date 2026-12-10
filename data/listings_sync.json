@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:47:31.087160+00:00",
+  "generatedAt": "2026-12-10T01:57:07.842689+00:00",
   "agentUrl": "https://propriodirect.com/sabrina-lagasse/",
   "includeSold": true,
   "maxListings": 30,
@@ -33,6 +33,36 @@
       "source": "centris",
       "publicPath": "/ca/qc/longueuil-saint-hubert/centre/2355-rue-henri-cyr-301/",
       "ogShareImage": "assets/img/proprietes/26933702/og-share.jpg"
+    },
+    {
+      "uls": "15198672",
+      "photoCount": 21,
+      "photos": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg",
+        "10.jpg",
+        "11.jpg",
+        "12.jpg",
+        "13.jpg",
+        "14.jpg",
+        "15.jpg",
+        "16.jpg",
+        "17.jpg",
+        "18.jpg",
+        "19.jpg",
+        "20.jpg",
+        "21.jpg"
+      ],
+      "source": "centris",
+      "publicPath": "/ca/qc/saint-amable/centre/271-rue-daniel-s/",
+      "ogShareImage": "assets/img/proprietes/15198672/og-share.jpg"
     },
     {
       "uls": "11428827",
@@ -73,36 +103,6 @@
       "source": "centris",
       "publicPath": "/ca/qc/sorel-tracy/centre/369a-369b-rue-du-bord-de-l-eau/",
       "ogShareImage": "assets/img/proprietes/11428827/og-share.jpg"
-    },
-    {
-      "uls": "15198672",
-      "photoCount": 21,
-      "photos": [
-        "01.jpg",
-        "02.jpg",
-        "03.jpg",
-        "04.jpg",
-        "05.jpg",
-        "06.jpg",
-        "07.jpg",
-        "08.jpg",
-        "09.jpg",
-        "10.jpg",
-        "11.jpg",
-        "12.jpg",
-        "13.jpg",
-        "14.jpg",
-        "15.jpg",
-        "16.jpg",
-        "17.jpg",
-        "18.jpg",
-        "19.jpg",
-        "20.jpg",
-        "21.jpg"
-      ],
-      "source": "centris",
-      "publicPath": "/ca/qc/saint-amable/centre/271-rue-daniel-s/",
-      "ogShareImage": "assets/img/proprietes/15198672/og-share.jpg"
     },
     {
       "uls": "24830070",
