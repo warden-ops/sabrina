@@ -1,7 +1,7 @@
 {
   "baseUrl": "https://vendreavecsabrina.ca",
   "agentUrl": "https://propriodirect.com/sabrina-lagasse/",
-  "generatedAt": "2026-12-12T04:46:38.367105+00:00",
+  "generatedAt": "2026-12-13T03:32:02.482659+00:00",
   "listings": [
     {
       "uls": "26933702",
@@ -89,91 +89,6 @@
       "additionalInfo": "Confort, emplacement stratégique et commodités! Bienvenue au 2355, rue Henri-Cyr, à Saint-Hubert! Située au 3e étage, cette charmante unité vous propose un milieu de vie agréable et fonctionnel, où chaque espace répond aux besoins du quotidien. LES CARACTÉRISTIQUES DE L'UNITÉ Deux chambres à coucher de bonnes dimensions; Salon accueillant et convivial; Cuisine fonctionnelle; Salle à manger idéale pour recevoir; Salle de bain avec douche indépendante et baignoire; Terrasse privée pour profiter pleinement des belles journées. DES ATOUTS Cette unité bénéficie de deux espaces de stationnement ainsi que d'un espace de rangement extérieur. Ce dernier constitue un avantage considérable, puisque seulement quatre copropriétaires bénéficient d'un rangement extérieur au sein de cette copropriété. UN EMPLACEMENT STRATÉGIQUE Profitez des avantages d'un secteur résidentiel tout en bénéficiant d'une proximité appréciable avec les services essentiels. À quelques pas du parc Donald-Scott et de son aire de jeux; À proximité des écoles primaires, secondaires et des garderies; Près des Promenades du Parc et du Carrefour Saint-Hubert; Épiceries, pharmacies, restaurants, institutions financières et nombreux commerces facilement accessibles; À proximité du boulevard Cousineau et du chemin de Chambly; Accès facile au transport en commun et aux pistes cyclables; À quelques minutes des Promenades Saint-Bruno; Accès facile à l'autoroute 30 et à la route 116. Que vous soyez à la recherche d'une première propriété ou d'un milieu de vie pratique et agréable, ce condo saura répondre à vos attentes grâce à son emplacement et à ses commodités distinctives. Une belle occasion de devenir propriétaire dans un secteur où tout est à portée de main! Planifiez votre visite dès maintenant!"
     },
     {
-      "uls": "15198672",
-      "country": "ca",
-      "province": "qc",
-      "city": "saint-amable",
-      "sector": "centre",
-      "street": "271-rue-daniel-s",
-      "title": "271, Rue Daniel S. - Saint-Amable",
-      "shareTitle": "Maison de plain-pied - 271, Rue Daniel S., Saint-Amable",
-      "price": "475 000 $",
-      "address": "271, Rue Daniel S.",
-      "cityLabel": "Saint-Amable",
-      "propertyType": "Maison de plain-pied",
-      "size": "",
-      "beds": "3",
-      "baths": "2",
-      "sold": false,
-      "isNew": true,
-      "description": "Un véritable coup de coeur à Saint-Amable! Cette charmante propriété vous séduira par sa magnifique cuisine rénovée au goût du jour, ses deux chambres à coucher au rez-de-chaussée et ses deux salles de bain, dont une avec grande douche vitrée. Sa superbe cour aménagée avec spa et nombreuses terrasses vous invite à la détente, tout en nécessitant peu d'entretien. Le sous-sol offre un beau potentiel avec quelques travaux de finition à compléter. Située dans un secteur familial, à proximité des écoles, des parcs et des services, cette propriété offre un bel équilibre entre confort et qualité de vie. Une visite saura vous charmer!",
-      "proprioUrl": "https://propriodirect.com/monteregie/saint-amable/maison-de-plain-pied-a-vendre/271-rue-daniel-s-15198672/",
-      "centrisUrl": "https://www.centris.ca/fr/propriete~a-vendre/15198672",
-      "fallbackImage": "15198672.jpg",
-      "publicPath": "/ca/qc/saint-amable/centre/271-rue-daniel-s/",
-      "postalCode": "J0L1N0",
-      "datePosted": "2026/12/07",
-      "yearBuilt": "1996",
-      "livingArea": "",
-      "floorLevel": "",
-      "condoFees": "",
-      "parking": "",
-      "highlights": {
-        "Année de construction": "1996"
-      },
-      "details": {
-        "Toiture": "Bardeaux d'asphalte",
-        "Zonage": "Résidentiel",
-        "Mode de chauffage": "Air soufflé",
-        "Système d'égouts": "Municipal",
-        "Fenêtres": "PVC",
-        "Approvisionnement en eau": "Municipalité"
-      },
-      "inclusions": "Gazébo, store du salon, store cuisine, rideaux porte-patio, rideau chambre enfant, lit escamotable, hotte-four-micro-onde, tempo double, céramique pour la salle de bains, meuble foyer décoratif, déshumidificateur. Exclu Rideaux opaque chambre à coucher principale, rideaux du salon, décoration murale, miroir chambre à coucher principale, cadre chambre à coucher enfant, horloge, support de téléviseur. Borne flo",
-      "exclusions": "",
-      "rooms": [
-        {
-          "name": "Hall d'entrée/Vestibule",
-          "level": "1er niveau/RDC",
-          "dimensions": "6.3 X 3.2 ft / 1.91 X 0.97 m",
-          "flooring": "Céramique"
-        },
-        {
-          "name": "Salon",
-          "level": "1er niveau/RDC",
-          "dimensions": "12.8 X 11.2 ft / 3.86 X 3.40 m",
-          "flooring": "Linoléum"
-        },
-        {
-          "name": "Cuisine",
-          "level": "1er niveau/RDC",
-          "dimensions": "14.11 X 11.2 ft / 4.55 X 3.40 m",
-          "flooring": "Linoléum"
-        },
-        {
-          "name": "Chambre à coucher principale",
-          "level": "1er niveau/RDC",
-          "dimensions": "13 X 10.2 ft / 3.96 X 3.10 m",
-          "flooring": "Linoléum"
-        },
-        {
-          "name": "Salle de bains",
-          "level": "1er niveau/RDC",
-          "dimensions": "7.11 X 7.3 ft / 2.41 X 2.21 m",
-          "flooring": "Céramique"
-        }
-      ],
-      "taxes": {
-        "Total taxes": "3,678 $",
-        "Taxes municipales": "3,403 $",
-        "Taxes scolaires": "275 $",
-        "Terrain": "180,500 $",
-        "Bâtiment": "233,200 $",
-        "Évaluation totale": "413,700 $"
-      },
-      "additionalInfo": "Découvrez le 271, rue Daniel Sud à Saint-Amable, une charmante propriété où confort, convivialité et qualité de vie se rencontrent! UN INTÉRIEUR CHALEUREUX ET FONCTIONNEL Le rez-de-chaussée vous accueille avec une magnifique cuisine rénovée au goût du jour, un salon, deux chambres à coucher ainsi qu'une belle salle de bain agrémentée d'une grande douche vitrée. Le sous-sol propose une troisième chambre à coucher, une salle familiale, une salle de bain avec baignoire et espace laveuse-sécheuse, un espace de rangement ainsi qu'une salle mécanique. Il ne reste qu'à compléter la finition du gypse, et des plafonds pour profiter pleinement de cet espace et le personnaliser selon vos goûts. UNE COUR PENSÉE POUR PROFITER DE LA VIE Laissez-vous charmer par cette magnifique cour aménagée, véritable espace de détente à domicile! Ses nombreuses terrasses vous permettront de créer différents espaces de vie extérieurs, que ce soit pour recevoir vos proches, savourer votre café matinal ou profiter d'un moment de relaxation dans le spa. Un aménagement qui nécessite peu d'entretien gazonné et vous permet de consacrer davantage de temps aux petits plaisirs de la vie! UN EMPLACEMENT DE CHOIX POUR TOUTE LA FAMILLE Située dans un secteur résidentiel de Saint-Amable, cette propriété bénéficie d'un environnement propice à la vie familiale, à proximité des écoles primaires et secondaire, des garderies, des parcs, du réseau cyclable, des commerces et des services essentiels. Profitez notamment du parc Notre-Dame-de-la-Paix, de ses installations aquatiques et récréatives, ainsi que du parc Le Rocher pour vos escapades en nature et vos activités de plein air. Une propriété qui vous invite à profiter pleinement de chaque saison, à l'intérieur comme à l'extérieur. Venez découvrir votre prochain chez-vous!"
-    },
-    {
       "uls": "11428827",
       "country": "ca",
       "province": "qc",
@@ -252,6 +167,93 @@
         "Évaluation totale": "333,900 $"
       },
       "additionalInfo": "Magnifique duplex ayant bénéficié d'un entretien remarquable au fil des années par sa propriétaire actuelle. Composé de deux spacieux logements de type 5 ½, cet immeuble représente une belle occasion d'investissement. LOGEMENT SUPÉRIEUR Grande cuisine rénovée au goût du jour; Superbe salle de bain rénovée avec grande douche et bain; Trois chambres à coucher de bonnes dimensions; Espaces de vie chaleureux et accueillants; Locataire fiable et respectueuse, ponctuelle dans le paiement de son loyer et prenant grand soin de son logement. LOGEMENT INFÉRIEUR Spacieux logement de type 5 ½; Planchers rénovés; Logement propre et soigneusement entretenu par la locataire actuelle; Espaces de vie fonctionnels et confortables. EXTÉRIEUR Grand terrain arrière permettant de profiter pleinement des belles journées estivales; Cabanon offrant un espace de rangement supplémentaire. SECTEUR À proximité de la rivière Richelieu; Près du parc Bord-de-l'Eau et du parc du Marinier; Environnement agréable, propice aux promenades et aux activités extérieures. La qualité de l'entretien de l'immeuble, les rénovations effectuées ainsi que le soin apporté aux logements par les locataires actuelles constituent de véritables atouts pour un futur acquéreur. Une excellente occasion pour un investisseur à la recherche d'un immeuble bien entretenu avec des locataires déjà en place! La vendeuse va rester dans son logement et est prête à payer un loyer de 1200$ par mois. L'offre d'achat devra être conditionnelle à ce qu'elle puisse rester pour un minimum de 5 ans à partir de l'acte de vente"
+    },
+    {
+      "uls": "15198672",
+      "country": "ca",
+      "province": "qc",
+      "city": "saint-amable",
+      "sector": "centre",
+      "street": "271-rue-daniel-s",
+      "title": "271, Rue Daniel S. - Saint-Amable",
+      "shareTitle": "Maison de plain-pied - 271, Rue Daniel S., Saint-Amable",
+      "price": "475 000 $",
+      "address": "271, Rue Daniel S.",
+      "cityLabel": "Saint-Amable",
+      "propertyType": "Maison de plain-pied",
+      "size": "",
+      "beds": "3",
+      "baths": "2",
+      "sold": false,
+      "isNew": true,
+      "description": "Un véritable coup de coeur à Saint-Amable! Cette charmante propriété vous séduira par sa magnifique cuisine rénovée au goût du jour, ses deux chambres à coucher au rez-de-chaussée et ses deux salles de bain, dont une avec grande douche vitrée. Sa superbe cour aménagée avec spa et nombreuses terrasses vous invite à la détente, tout en nécessitant peu d'entretien. Le sous-sol offre un beau potentiel avec quelques travaux de finition à compléter. Située dans un secteur familial, à proximité des écoles, des parcs et des services, cette propriété offre un bel équilibre entre confort et qualité de vie. Une visite saura vous charmer!",
+      "proprioUrl": "https://propriodirect.com/monteregie/saint-amable/maison-de-plain-pied-a-vendre/271-rue-daniel-s-15198672/",
+      "centrisUrl": "https://www.centris.ca/fr/propriete~a-vendre/15198672",
+      "fallbackImage": "15198672.jpg",
+      "publicPath": "/ca/qc/saint-amable/centre/271-rue-daniel-s/",
+      "postalCode": "J0L1N0",
+      "datePosted": "2026/12/07",
+      "yearBuilt": "1996",
+      "livingArea": "",
+      "floorLevel": "",
+      "condoFees": "",
+      "parking": "",
+      "highlights": {
+        "Année de construction": "1996"
+      },
+      "details": {
+        "Équipement disponible": "Thermopompe centrale",
+        "Toiture": "Bardeaux d'asphalte",
+        "Zonage": "Résidentiel",
+        "Mode de chauffage": "Air soufflé",
+        "Armoires": "Polyester",
+        "Système d'égouts": "Municipal",
+        "Fenêtres": "PVC",
+        "Approvisionnement en eau": "Municipalité"
+      },
+      "inclusions": "Gazébo, store du salon, store cuisine, rideaux porte-patio, rideau chambre enfant, lit escamotable, hotte-four-micro-onde, tempo double, céramique pour la salle de bains, meuble foyer décoratif, déshumidificateur. Exclu Rideaux opaque chambre à coucher principale, rideaux du salon, décoration murale, miroir chambre à coucher principale, cadre chambre à coucher enfant, horloge, support de téléviseur. Borne flo",
+      "exclusions": "",
+      "rooms": [
+        {
+          "name": "Hall d'entrée/Vestibule",
+          "level": "1er niveau/RDC",
+          "dimensions": "6.3 X 3.2 ft / 1.91 X 0.97 m",
+          "flooring": "Céramique"
+        },
+        {
+          "name": "Salon",
+          "level": "1er niveau/RDC",
+          "dimensions": "12.8 X 11.2 ft / 3.86 X 3.40 m",
+          "flooring": "Linoléum"
+        },
+        {
+          "name": "Cuisine",
+          "level": "1er niveau/RDC",
+          "dimensions": "14.11 X 11.2 ft / 4.55 X 3.40 m",
+          "flooring": "Linoléum"
+        },
+        {
+          "name": "Chambre à coucher principale",
+          "level": "1er niveau/RDC",
+          "dimensions": "13 X 10.2 ft / 3.96 X 3.10 m",
+          "flooring": "Linoléum"
+        },
+        {
+          "name": "Salle de bains",
+          "level": "1er niveau/RDC",
+          "dimensions": "7.11 X 7.3 ft / 2.41 X 2.21 m",
+          "flooring": "Céramique"
+        }
+      ],
+      "taxes": {
+        "Total taxes": "3,678 $",
+        "Taxes municipales": "3,403 $",
+        "Taxes scolaires": "275 $",
+        "Terrain": "180,500 $",
+        "Bâtiment": "233,200 $",
+        "Évaluation totale": "413,700 $"
+      },
+      "additionalInfo": "Découvrez le 271, rue Daniel Sud à Saint-Amable, une charmante propriété où confort, convivialité et qualité de vie se rencontrent! UN INTÉRIEUR CHALEUREUX ET FONCTIONNEL Le rez-de-chaussée vous accueille avec une magnifique cuisine rénovée au goût du jour, un salon, deux chambres à coucher ainsi qu'une belle salle de bain agrémentée d'une grande douche vitrée. Le sous-sol propose une troisième chambre à coucher, une salle familiale, une salle de bain avec baignoire et espace laveuse-sécheuse, un espace de rangement ainsi qu'une salle mécanique. Il ne reste qu'à compléter la finition du gypse, et des plafonds pour profiter pleinement de cet espace et le personnaliser selon vos goûts. UNE COUR PENSÉE POUR PROFITER DE LA VIE Laissez-vous charmer par cette magnifique cour aménagée, véritable espace de détente à domicile! Ses nombreuses terrasses vous permettront de créer différents espaces de vie extérieurs, que ce soit pour recevoir vos proches, savourer votre café matinal ou profiter d'un moment de relaxation dans le spa. Un aménagement qui nécessite peu d'entretien gazonné et vous permet de consacrer davantage de temps aux petits plaisirs de la vie! UN EMPLACEMENT DE CHOIX POUR TOUTE LA FAMILLE Située dans un secteur résidentiel de Saint-Amable, cette propriété bénéficie d'un environnement propice à la vie familiale, à proximité des écoles primaires et secondaire, des garderies, des parcs, du réseau cyclable, des commerces et des services essentiels. Profitez notamment du parc Notre-Dame-de-la-Paix, de ses installations aquatiques et récréatives, ainsi que du parc Le Rocher pour vos escapades en nature et vos activités de plein air. Une propriété qui vous invite à profiter pleinement de chaque saison, à l'intérieur comme à l'extérieur. Venez découvrir votre prochain chez-vous!"
     },
     {
       "uls": "24830070",
