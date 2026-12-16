@@ -48,6 +48,14 @@
       "area": "Sorel-Tracy",
       "status": "vendu",
       "uls": "27154952"
+    },
+    {
+      "lat": 45.40871,
+      "lng": -73.25393,
+      "title": "Ch. Ste-Thérèse",
+      "area": "Carignan",
+      "status": "vendu",
+      "uls": "20564170"
     }
   ]
 }

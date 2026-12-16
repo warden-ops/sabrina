@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:23:59.988742+00:00",
+  "generatedAt": "2026-12-16T20:35:28.514049+00:00",
   "agentUrl": "https://propriodirect.com/sabrina-lagasse/",
   "includeSold": true,
   "maxListings": 30,
@@ -142,14 +142,6 @@
       "ogShareImage": "assets/img/proprietes/24830070/og-share.jpg"
     },
     {
-      "uls": "20564170",
-      "photoCount": 0,
-      "photos": [],
-      "source": "proprio",
-      "publicPath": "/ca/qc/carignan/centre/4504-ch-ste-therese/",
-      "ogShareImage": null
-    },
-    {
       "uls": "27574056",
       "photoCount": 14,
       "photos": [
@@ -171,6 +163,14 @@
       "source": "centris",
       "publicPath": "/ca/qc/hinchinbrooke/centre/2160-ch-d-athelstan/",
       "ogShareImage": "assets/img/proprietes/27574056/og-share.jpg"
+    },
+    {
+      "uls": "20564170",
+      "photoCount": 0,
+      "photos": [],
+      "source": "proprio",
+      "publicPath": "/ca/qc/carignan/centre/4504-ch-ste-therese/",
+      "ogShareImage": null
     },
     {
       "uls": "27154952",

@@ -1,6 +1,6 @@
 {
   "generatedFrom": "scripts/update_map_pins.py",
-  "pinCount": 6,
+  "pinCount": 7,
   "pins": [
     {
       "lat": 45.89549,
@@ -45,6 +45,14 @@
       "area": "Sorel-Tracy",
       "status": "vendu",
       "uls": "27154952"
+    },
+    {
+      "lat": 45.40871,
+      "lng": -73.25393,
+      "title": "Ch. Ste-Thérèse",
+      "area": "Carignan",
+      "status": "vendu",
+      "uls": "20564170"
     }
   ]
 }
